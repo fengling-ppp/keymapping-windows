@@ -1,0 +1,13 @@
+# Public repository contains documentation only; upload binaries to Releases.
+*.exe
+*.dll
+*.pdb
+*.zip
+*.cs
+*.csproj
+*.sln
+*.xml
+*.log
+private-source/
+qa/
+backup*/
